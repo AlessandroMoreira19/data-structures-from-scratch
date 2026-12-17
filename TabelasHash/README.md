@@ -1,6 +1,6 @@
 # Tabela Hash - Encadeamento Externo
 
-Este repositório contém a implementação e a análise de uma Tabela Hash em **Python**, desenvolvida como resolução do exercício proposto no arquivo Fei - 4° Semestre. O projeto demonstra o funcionamento da função de espalhamento (hash) e o tratamento de colisões utilizando listas encadeadas (encadeamento externo).
+Este repositório contém a implementação e a análise de uma Tabela Hash em **Python** construída do zero. O projeto demonstra o funcionamento da função de espalhamento (hash) e o tratamento de colisões utilizando listas encadeadas (encadeamento externo).
 
 ## 🧮 1. Cálculos da Função Hash
 
@@ -59,4 +59,5 @@ O código foi implementado em **Python** utilizando Orientação a Objetos para 
 2. Certifique-se de possuir o Python 3.x instalado.
 3. No terminal, navegue até a pasta do projeto e execute:
    ```bash
-   python tabela_hash.py
+   python Tabelas_hash.py
+   ```

@@ -10,7 +10,7 @@ Este projeto implementa um sistema de gerenciamento de pedidos cuja fila de prio
 3. Navegue até o diretório:
    `cd <nome-do-diretorio>`
 4. Execute o programa:
-   `python pedidos_heap.py` (ou `python3 pedidos_heap.py`).
+   `python Pedidos_heap.py` (ou `python3 Pedidos_heap.py`).
 
 ## ⚙️ Descrição das Operações do Heap
 

@@ -10,7 +10,7 @@ Este repositório contém a implementação em **C** do clássico jogo Genius. A
 3. Navegue até o diretório do projeto:
    `cd <nome-do-diretorio>`
 4. Compile o código-fonte via terminal executando:
-   `gcc genius_fila.c -o genius`
+   `gcc Genius.c -o genius`
 5. Execute o jogo:
    - **No Linux/Mac:** `./genius`
    - **No Windows:** `genius.exe`

@@ -12,7 +12,7 @@ Nenhuma estrutura de lista nativa (`list`, `deque`) foi utilizada para armazenar
 3. Navegue até o diretório do projeto:
    `cd <nome-do-diretorio>`
 4. Execute o programa via terminal:
-   `python hanoi.py` (ou `python3 hanoi.py`, dependendo do seu sistema).
+   `python "Torre de Hanói.py"` (ou `python3 "Torre de Hanói.py"`, dependendo do seu sistema).
 
 ## ⚙️ Operações da Pilha Implementadas
 

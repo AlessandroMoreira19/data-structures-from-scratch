@@ -10,7 +10,7 @@ Este repositório contém a implementação em **Python** de um sistema de geren
 3. Navegue até o diretório do projeto:
    `cd <nome-do-diretorio>`
 4. Execute o programa via terminal:
-   - **No Linux/Mac/Windows:** `python playlist.py` (ou `python3 playlist.py`)
+   - **No Linux/Mac/Windows:** `python Playlist.py` (ou `python3 Playlist.py`)
 
 ## 🎮 Exemplo de Execução
 

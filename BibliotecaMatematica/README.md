@@ -1,6 +1,6 @@
 # Análise de Dados com Arrays e Vetores em C
 
-Este repositório contém a implementação em **C** de uma aplicação capaz de armazenar e manipular vetores de números reais utilizando Arrays como estrutura de dados. A aplicação foi desenvolvida do zero, sem o uso de bibliotecas numéricas externas para a estrutura, e implementa cálculos algébricos avançados conforme as orientações do exercício "Fei - 4° Semestre".
+Este repositório contém a implementação em **C** de uma aplicação capaz de armazenar e manipular vetores de números reais utilizando Arrays como estrutura de dados. A aplicação foi desenvolvida do zero, sem o uso de bibliotecas numéricas externas para a estrutura, e implementa cálculos algébricos avançados e similaridade de cosseno.
 
 ## 🛠️ Instruções para Compilação e Execução
 
@@ -12,11 +12,11 @@ Como o código faz uso da biblioteca matemática padrão do C (`math.h`) para ca
 3. Navegue até o diretório do projeto:
    `cd <nome-do-diretorio>`
 4. Compile o código executando no terminal:
-   `gcc vetores_app.c -o vetores_app -lm`
+   `gcc BibliotecaMatematica.c -o biblioteca_matematica -lm`
    *(A flag `-lm` é obrigatória em sistemas baseados em Unix, como Linux e macOS, para compilar a biblioteca `math.h`)*.
 5. Execute o programa:
-   - **No Linux/Mac:** `./vetores_app`
-   - **No Windows:** `vetores_app.exe`
+   - **No Linux/Mac:** `./biblioteca_matematica`
+   - **No Windows:** `biblioteca_matematica.exe`
 
 ## 🎮 Exemplos de Execução
 
